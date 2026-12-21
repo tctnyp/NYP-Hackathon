@@ -24,7 +24,7 @@
     "@aws-sdk/s3-request-presigner": "3.1189.0"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "jest": "^30.5.2"
   }
 }
